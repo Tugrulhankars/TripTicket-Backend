@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "API.Controllers.BusController",
+    "Method": "GetAllBus",
+    "RelativePath": "api/Bus/getAllBus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "getAllBusQuery",
+        "Type": "Application.Features.Bus.Queries.GetAll.GetAllBusQuery",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API.Controllers.BusController",
+    "Method": "Create",
+    "RelativePath": "createBus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "PlateNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "SeatCount",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SeatDesign",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

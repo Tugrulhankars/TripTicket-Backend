@@ -1,0 +1,87 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/createBus": {
+      "post": {
+        "tags": [
+          "Bus"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "PlateNumber": {
+                    "type": "string"
+                  },
+                  "SeatCount": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "SeatDesign": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "PlateNumber": {
+                  "style": "form"
+                },
+                "SeatCount": {
+                  "style": "form"
+                },
+                "SeatDesign": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bus/getAllBus": {
+      "get": {
+        "tags": [
+          "Bus"
+        ],
+        "parameters": [
+          {
+            "name": "getAllBusQuery",
+            "in": "query",
+            "schema": {
+              "$ref": "#/components/schemas/GetAllBusQuery"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GetAllBusQuery": {
+        "type": "object",
+        "additionalProperties": false
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Bus"
+    }
+  ]
+}

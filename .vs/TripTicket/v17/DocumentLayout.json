@@ -1,0 +1,906 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C project\\TripTicket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\voyages\\commands\\create\\createvoyagecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\voyages\\commands\\create\\createvoyagecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\voyages\\commands\\create\\createvoyagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\voyages\\commands\\create\\createvoyagecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\queries\\getall\\getallbusqueryreponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\queries\\getall\\getallbusqueryreponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\context\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\context\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\queries\\getall\\getallbusquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\queries\\getall\\getallbusquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\mappings\\busmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\mappings\\busmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4C1F9C-1FFA-4495-8599-2386FA424A08}|API\\API.csproj|c:\\c project\\tripticket\\api\\controllers\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4C1F9C-1FFA-4495-8599-2386FA424A08}|API\\API.csproj|solutionrelative:api\\controllers\\buscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\commands\\create\\createbuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\commands\\create\\createbuscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\voyageentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\voyageentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\userentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\userentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\ticketentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\ticketentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\seatentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\seatentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\reservationentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\reservationentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\paymententitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\paymententitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\passengerentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\passengerentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\emailentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\emailentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\busentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\busentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\baseentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\baseentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\migrations\\20251214225804_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20251214225804_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructureregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\entityconfigurations\\roleentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\entityconfigurations\\roleentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C project\\TripTicket\\Infrastructure\\Migrations\\20251214225555_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Migrations\\20251214225555_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\applicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\applicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E4C1F9C-1FFA-4495-8599-2386FA424A08}|API\\API.csproj|c:\\c project\\tripticket\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E4C1F9C-1FFA-4495-8599-2386FA424A08}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\commands\\create\\createbusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\commands\\create\\createbusresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\bus\\commands\\create\\createbuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\bus\\commands\\create\\createbuscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\voyage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\voyage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\voyages\\commands\\create\\createvoyageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\voyages\\commands\\create\\createvoyageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\features\\voyages\\mappings\\voyagemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\features\\voyages\\mappings\\voyagemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\voyagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\voyagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\ticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\seatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\passengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\passengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\emailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\emailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\c project\\tripticket\\infrastructure\\persistance\\repositories\\busrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\busrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\ivoyagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\ivoyagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iseatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\ipassengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\ipassengerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|c:\\c project\\tripticket\\application\\interfaces\\repositories\\iemailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C11ECEB6-5E7B-449A-846A-C78BB7729D64}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repositories\\iemailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|c:\\c project\\tripticket\\domain\\entities\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740A5EB7-55E4-437A-ADA4-3F52B929572E}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateVoyageCommand.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommand.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommand.cs",
+              "RelativeToolTip": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:57:08.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAllBusQueryReponse.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQueryReponse.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQueryReponse.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQueryReponse.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQueryReponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T23:13:56.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Context\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Context\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Context\\AppDbContextFactory.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Context\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:49:58.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateVoyageCommandHandler.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommandHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommandHandler.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommandHandler.cs",
+              "RelativeToolTip": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:58:53.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetAllBusQuery.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQuery.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQuery.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Queries\\GetAll\\GetAllBusQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T23:13:08.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAsyncRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IAsyncRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IAsyncRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IAsyncRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IAsyncRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:54:23.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BusMapping.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Mappings\\BusMapping.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Mappings\\BusMapping.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Mappings\\BusMapping.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Mappings\\BusMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:46:04.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BusController.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\API\\Controllers\\BusController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\BusController.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\API\\Controllers\\BusController.cs",
+              "RelativeToolTip": "API\\Controllers\\BusController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:30:52.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T23:12:00.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateBusCommandHandler.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusCommandHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Commands\\Create\\CreateBusCommandHandler.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusCommandHandler.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Commands\\Create\\CreateBusCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwBoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:07:31.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\PaymentEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\PaymentEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\PaymentEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\PaymentEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:48.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\UserEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\UserEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\UserEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\UserEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:57:03.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReservationEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\ReservationEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\ReservationEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\ReservationEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\ReservationEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:53.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SeatEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\SeatEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\SeatEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\SeatEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\SeatEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:59.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VoyageEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\VoyageEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\VoyageEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\VoyageEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\VoyageEntityTypeConfiguration.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:59:06.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\TicketEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\TicketEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\TicketEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\TicketEntityTypeConfiguration.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:59:01.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PassengerEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\PassengerEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\PassengerEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\PassengerEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\PassengerEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:43.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmailEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\EmailEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\EmailEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\EmailEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\EmailEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:42.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BusEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\BusEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\BusEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\BusEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\BusEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:38.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\BaseEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\BaseEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\BaseEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\BaseEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:36.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251214225804_init.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Migrations\\20251214225804_init.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20251214225804_init.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Migrations\\20251214225804_init.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20251214225804_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:58:05.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:57:49.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RoleEntityTypeConfiguration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\RoleEntityTypeConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\EntityConfigurations\\RoleEntityTypeConfiguration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\EntityConfigurations\\RoleEntityTypeConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\EntityConfigurations\\RoleEntityTypeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:56:51.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251214225555_init.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Migrations\\20251214225555_init.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20251214225555_init.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Migrations\\20251214225555_init.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20251214225555_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:55:56.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InfrastructureRegistration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\InfrastructureRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\InfrastructureRegistration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\InfrastructureRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\InfrastructureRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:23:24.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:50:50.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Bus.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Bus.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Bus.cs",
+              "RelativeToolTip": "Domain\\Entities\\Bus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:12:52.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationRegistration.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\ApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "Application\\ApplicationRegistration.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\ApplicationRegistration.cs",
+              "RelativeToolTip": "Application\\ApplicationRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:20:26.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateBusResponse.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusResponse.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Commands\\Create\\CreateBusResponse.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusResponse.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Commands\\Create\\CreateBusResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:07:19.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateBusCommand.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Bus\\Commands\\Create\\CreateBusCommand.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Bus\\Commands\\Create\\CreateBusCommand.cs",
+              "RelativeToolTip": "Application\\Features\\Bus\\Commands\\Create\\CreateBusCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:07:09.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Seat.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Seat.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Seat.cs",
+              "RelativeToolTip": "Domain\\Entities\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:13:17.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Voyage.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Voyage.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Voyage.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Voyage.cs",
+              "RelativeToolTip": "Domain\\Entities\\Voyage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:13:23.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateVoyageResponse.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageResponse.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageResponse.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageResponse.cs",
+              "RelativeToolTip": "Application\\Features\\Voyages\\Commands\\Create\\CreateVoyageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:57:46.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "VoyageMapping.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Mappings\\VoyageMapping.cs",
+              "RelativeDocumentMoniker": "Application\\Features\\Voyages\\Mappings\\VoyageMapping.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Features\\Voyages\\Mappings\\VoyageMapping.cs",
+              "RelativeToolTip": "Application\\Features\\Voyages\\Mappings\\VoyageMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:00:58.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\ReservationRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:23:35.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SeatRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\SeatRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\SeatRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\SeatRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\SeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:22:29.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TicketRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\TicketRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\TicketRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\TicketRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\TicketRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:22:55.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:24:29.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "VoyageRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\VoyageRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\VoyageRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\VoyageRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\VoyageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:23:05.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:23:19.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PassengerRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\PassengerRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\PassengerRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\PassengerRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\PassengerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:22:16.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EmailRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\EmailRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\EmailRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\EmailRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\EmailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:22:40.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BusRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\BusRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\BusRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Infrastructure\\Persistance\\Repositories\\BusRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\BusRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:21:55.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IVoyageRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IVoyageRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IVoyageRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IVoyageRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IVoyageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:42:57.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:42:10.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ISeatRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\ISeatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:43:22.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:42:25.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:43:37.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IPassengerRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IPassengerRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IPassengerRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IPassengerRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IPassengerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:43:10.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\ITicketRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\ITicketRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\ITicketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:41:55.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IEmailRepository.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IEmailRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\Repositories\\IEmailRepository.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Application\\Interfaces\\Repositories\\IEmailRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\Repositories\\IEmailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:44:06.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Reservation.cs",
+              "RelativeToolTip": "Domain\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:01:23.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:16:50.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Email.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Email.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Email.cs",
+              "RelativeToolTip": "Domain\\Entities\\Email.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:40:18.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\C project\\TripTicket\\Domain\\Entities\\Passenger.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Passenger.cs",
+              "ToolTip": "C:\\C project\\TripTicket\\Domain\\Entities\\Passenger.cs",
+              "RelativeToolTip": "Domain\\Entities\\Passenger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T00:14:22.01Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
